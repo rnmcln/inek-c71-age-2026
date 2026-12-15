@@ -87,5 +87,5 @@ implemented in pure Python/NumPy and are reproducible from a single export.
 ## Licence and citation
 
 Code released under the MIT Licence ([`LICENSE`](LICENSE)). If you use it, please cite the
-associated article and this repository ([`CITATION.cff`](CITATION.cff)). On acceptance the
-repository will be archived on Zenodo and assigned a citable DOI.
+associated article and this repository ([`CITATION.cff`](CITATION.cff)). Releases are
+archived on Zenodo.

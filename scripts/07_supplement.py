@@ -225,8 +225,8 @@ para("Reproducibility. Analysis code, data-extraction instructions, and an "
      "(https://github.com/rnmcln/inek-c71-age-2026). To respect the terms of the "
      "data source, the repository does not redistribute the InEK data or derived "
      "data tables; all reported numbers can be regenerated from a DatenBrowser "
-     "export by running the pipeline. On acceptance, the repository will be "
-     "archived on Zenodo and assigned a citable DOI.", size=11, after=6)
+     "export by running the pipeline. The repository is archived on Zenodo "
+     "(DOI in the Data availability statement).", size=11, after=6)
 
 para("Supplementary Figure S1", bold=True, size=11, after=2)
 para("Cohort derivation and the two denominators used in the analysis.", size=10, after=4)
@@ -385,7 +385,7 @@ para("Items from the REporting of studies Conducted using Observational "
 _record = [
   ("RECORD 1.1", "Study design and data source indicated in title/abstract", "Title; Abstract (Methods)"),
   ("RECORD 6.1", "Population selection: codes, algorithms, diagnosis position", "Methods (Study population); Suppl. S1"),
-  ("RECORD 6.2", "Validation of codes used to select the population", "Not chart-validated (Limitations)"),
+  ("RECORD 6.2", "Validation of codes used to select the population", "Not validated in this dataset; external evidence in Methods (Data source) and Limitations"),
   ("RECORD 6.3", "Data linkage across databases or records", "Not applicable (aggregate export)"),
   ("RECORD 7.1", "Complete list of codes and algorithms used", "Suppl. S1 (ICD-10-GM, OPS codebook)"),
   ("RECORD 12.1", "Data-cleaning methods", "Methods (Statistical analysis); Suppl. S2"),

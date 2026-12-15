@@ -169,15 +169,16 @@ for (k,) in keymap:
     overall.append(f"{v} ({100*v/N:.1f})")
 d2.append(overall)
 make_table(h2, d2, [1.5, 1.4, 1.4, 1.2, 1.2, 1.3, 1.4], 9.4)
-para("All disposition categories showed a significant gradient with age "
-     "(Pearson chi-square and Cochran-Armitage trend, all p < 0.001). The overall "
-     "age-by-disposition association was modest in standardised terms (Cramer's "
-     "V = 0.11). "
+para("Each of the five tabulated disposition categories showed a significant "
+     "gradient with age (Pearson chi-square and Cochran-Armitage trend, all "
+     "p < 0.001). The overall age-by-disposition association was modest in "
+     "standardised terms (Cramer's V = 0.11). "
      "In-hospital mortality and transfers to nursing home, hospice, and other "
      "hospitals increased with age, while discharge home decreased. Cells with "
      "fewer than five episodes are suppressed in the source data and shown as <5; "
      "the other/unspecified category is derived as the residual to the age-band "
-     "total.", size=9, after=4, before=6)
+     "total and, in the 18-29 band, also contains the suppressed nursing-home "
+     "episodes.", size=9, after=4, before=6)
 
 doc.save("tables.docx")
 print("saved tables.docx; N =", N)
