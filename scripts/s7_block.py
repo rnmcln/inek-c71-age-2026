@@ -22,7 +22,7 @@ def build_s7(para, table, path="derived_data/multiyear.json"):
     para("Replication across data years in the principal-diagnosis cohort (C71 as principal "
          "diagnosis, adults). All counts were extracted directly from the InEK DatenBrowser with one "
          "query per data year, age band, and outcome. The 2023 extraction reproduced every disposition "
-         "count of the original export; all other cells were extracted in two independent passes, and "
+         "count of the June 2025 extraction; all other cells were extracted in two independent passes, and "
          "disagreements were resolved by a third query. For each outcome, cells give the percentage in the youngest (18-29) and "
          "oldest (80 or older) bands and the odds ratio per decade of age from a grouped-binomial "
          "logistic trend model (95% CI). Discharge categories: death (discharge reason 07), home (01, "
