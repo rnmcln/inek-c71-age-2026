@@ -1,5 +1,7 @@
 # inek-c71-age-2026
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25219323.svg)](https://doi.org/10.5281/zenodo.25219323)
+
 Analysis code for a nationwide, age-stratified study of hospital care, comorbidity, and
 discharge outcomes in adults with malignant brain neoplasm (ICD-10-GM **C71**) in Germany,
 using aggregate administrative data from the InEK DatenBrowser (§21 KHEntgG).
@@ -88,4 +90,4 @@ implemented in pure Python/NumPy and are reproducible from a single export.
 
 Code released under the MIT Licence ([`LICENSE`](LICENSE)). If you use it, please cite the
 associated article and this repository ([`CITATION.cff`](CITATION.cff)). Releases are
-archived on Zenodo.
+archived on Zenodo: https://doi.org/10.5281/zenodo.25219323 (all versions).
