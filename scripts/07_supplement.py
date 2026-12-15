@@ -374,6 +374,14 @@ for thr, lab in [(">=65", "\u2265 65 years"), (">=75", "\u2265 75 years")]:
 wS6 = [1.2, 1.9, 1.5, 1.7, 1.5, 1.7]
 table(hS6, dS6, wS6, sum(wS6))
 
+# ---- Table S7: replication across data years (if the multi-year extraction is present) ----
+import os as _os, sys as _sys
+if _os.path.exists("derived_data/multiyear.json"):
+    _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+    from s7_block import build_s7
+    doc.add_page_break()
+    build_s7(para, table)
+
 # ---- S4. Reporting checklist (RECORD) ----
 doc.add_section(WD_SECTION.NEW_PAGE)
 style_section(doc.sections[-1], landscape=False)

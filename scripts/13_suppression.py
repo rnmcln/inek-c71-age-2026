@@ -64,8 +64,25 @@ for name, code in PROC_SINGLE.items():
     procedures[name] = {b: (blank(up.cell(row=rr, column=UNION_COLS[i]).value) if rr else False)
                         for i, b in enumerate(BANDS)}
 
+# Cells that are blank in the export but were re-queried live in the DatenBrowser and returned
+# "Es wurden keine Fälle zu Ihren Filtereinstellungen gefunden" (no cases), as opposed to the
+# below-threshold message, are true zeros, not suppressed cells (multi-year extraction, 2023 rows).
+import csv, os
+verified_zero = []
+_mx = "data/multiyear_extraction.csv"
+if os.path.exists(_mx):
+    _key = {"death": "death", "hospice": "hospice", "home": "home",
+            "nursing": "nursing_home", "transfer": "transfer_hospital"}
+    for r in csv.DictReader(open(_mx)):
+        if r["year"] == "2023" and r["k"] in _key and r["res"] == "zero":
+            band = ">=80" if r["band"] == "80+" else r["band"]
+            if disposition[_key[r["k"]]].get(band):
+                disposition[_key[r["k"]]][band] = False
+                verified_zero.append([_key[r["k"]], band])
+
 out = {"bands": BANDS, "disposition": disposition,
-       "comorbidity": comorbidity, "procedures": procedures}
+       "comorbidity": comorbidity, "procedures": procedures,
+       "verified_zero": verified_zero}
 json.dump(out, open("derived_data/suppressed_cells.json", "w"), indent=2)
 
 nsupp = (sum(v for d in disposition.values() for v in d.values())

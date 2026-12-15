@@ -47,7 +47,7 @@ This regenerates, under your working copy:
   Charlson-weighted comorbidity point score, suppression map);
 - `figures/` — Figures 1–3 and Figure S1 (PNG + PDF);
 - `tables.docx` — Tables 1–2;
-- `supplement.docx` — Supplementary material (Tables S1–S6, RECORD checklist).
+- `supplement.docx` — Supplementary material (Tables S1–S7, RECORD checklist).
 
 None of these outputs are committed; `.gitignore` excludes `data/`, `derived_data/`,
 `figures/`, and generated documents.
@@ -73,7 +73,9 @@ inek-c71-age-2026/
     ├── 02_figures.py             Figures 1–3
     ├── 14_cohort_figure.py       Figure S1 (cohort derivation)
     ├── 06_tables.py              Tables 1–2
-    └── 07_supplement.py          Supplement (S1–S6, RECORD checklist)
+    ├── 07_supplement.py          Supplement (S1–S7, RECORD checklist)
+    ├── 15_multiyear.py           Replication across data years 2023–2025 (Table S7; optional input)
+    └── s7_block.py               Table S7 builder used by 07_supplement.py
 ```
 
 ## Statistical methods (brief)

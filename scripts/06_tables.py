@@ -174,11 +174,10 @@ para("Each of the five tabulated disposition categories showed a significant "
      "p < 0.001). The overall age-by-disposition association was modest in "
      "standardised terms (Cramer's V = 0.11). "
      "In-hospital mortality and transfers to nursing home, hospice, and other "
-     "hospitals increased with age, while discharge home decreased. Cells with "
-     "fewer than five episodes are suppressed in the source data and shown as <5; "
-     "the other/unspecified category is derived as the residual to the age-band "
-     "total and, in the 18-29 band, also contains the suppressed nursing-home "
-     "episodes.", size=9, after=4, before=6)
+     "hospitals increased with age, while discharge home decreased. No cell in this "
+     "table was suppressed; the nursing-home count in the 18-29 band is a true zero "
+     "(confirmed by a direct DatenBrowser query). The other/unspecified category is "
+     "derived as the residual to the age-band total.", size=9, after=4, before=6)
 
 doc.save("tables.docx")
 print("saved tables.docx; N =", N)

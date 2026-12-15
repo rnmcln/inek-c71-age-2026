@@ -84,6 +84,11 @@ high-voltage radiotherapy coding rose from 4.6% to 14.5%. The export has no dire
 tumour-resection denominator, so these coding patterns are compatible with, but do not
 establish, less frequent resection and more frequent biopsy in older age bands.
 
+**Replication across data years.** The principal-diagnosis outcomes were re-extracted directly
+from the DatenBrowser for the 2023, 2024 and 2025 data years (one query per age band and
+outcome). The 2023 extraction reproduced every count of the original export, and the age
+gradients were reproduced in 2024 and 2025 (Supplementary Table S7).
+
 ## What the analysis does not establish
 
 The data are aggregate, cross-sectional, and episode-level. They cannot support patient-level

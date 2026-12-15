@@ -25,8 +25,11 @@ STEPS = [
     "02_figures.py",             # Figures 1-3
     "14_cohort_figure.py",       # Figure S1 (cohort derivation)
     "06_tables.py",              # Tables 1-2
-    "07_supplement.py",          # Supplement (S1-S6, RECORD checklist)
+    "07_supplement.py",          # Supplement (S1-S7, RECORD checklist)
 ]
+
+if os.path.exists("data/multiyear_extraction.csv"):
+    STEPS.insert(STEPS.index("06_tables.py"), "15_multiyear.py")   # Table S7 replication
 
 for s in STEPS:
     print(f"\n=== {s} ===")

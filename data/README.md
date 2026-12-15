@@ -61,3 +61,25 @@ above. Age bands are, in order: 18–29, 30–39, 40–49, 50–54, 55–59, 60�
   technique; 5-989 fluorescence-guided surgery; 5-022.00 external ventricular drain; 5-988.x
   intraoperative navigation; 1-511.00/1-511.01 supratentorial stereotactic biopsy; 8-522.x
   inpatient high-voltage radiotherapy.
+
+## Multi-year replication (optional; Supplementary Table S7)
+
+`scripts/15_multiyear.py` reads `data/multiyear_extraction.csv`, one row per DatenBrowser query,
+with columns `year, dataset, band, k, discharge_codes, res, n, male_pct, extracted`. Each row is
+one query in the Daten-Selektion form of the stated dataset:
+
+- **Datasets:** "Datenlieferung DRG 2023 gruppiert nach 2024", "Datenlieferung DRG 2024
+  gruppiert nach 2025", "Datenlieferung DRG 2025 gruppiert nach 2026".
+- **Hauptdiagnose:** C71.0–C71.9. **Altersklasse:** one adult band per query (18–29 … 80+).
+- **k = cohort:** no further filter; `n` = Fallzahl, `male_pct` = männlich (%).
+- **Entlassungsgrund** (k = death / home / nursing / hospice / transfer): 07 / 01 + 02 / 10 / 11 /
+  06 + 08.
+- **Nebendiagnose** (k = cm_*; no discharge filter), all subcodes of: diabetes E10–E14; renal
+  N17, N18, N19; dementia F00, F01, F02, F03, F04, F05.0, F05.1, G30; heart failure I11.0, I50;
+  cerebrovascular I61, I62, I63, I65, I69.
+- **res:** `ok` (Fallzahl shown), `zero` ("Es wurden keine Fälle zu Ihren Filtereinstellungen
+  gefunden") or `few` (below the display threshold of five cases).
+
+For 2023 these queries reproduce every disposition count of the original export. A `zero`
+result in a cell that is blank in the export marks a true zero rather than a suppressed cell
+(`scripts/13_suppression.py`).
