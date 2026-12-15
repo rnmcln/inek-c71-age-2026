@@ -11,7 +11,7 @@ from docx.oxml import OxmlElement
 BLACK = RGBColor(0, 0, 0)
 FONT = "Times New Roman"
 HDR = "D9E2F3"
-RT = "Age and hospital care in malignant glioma"
+RT = "Age and inpatient care in malignant glioma"
 BANDS = ["18-29", "30-39", "40-49", "50-54", "55-59", "60-64", "65-74", "75-79", ">=80"]
 DISP = ["18-29", "30-39", "40-49", "50-54", "55-59", "60-64", "65-74", "75-79", "≥80"]
 
@@ -116,8 +116,8 @@ def fmt_p(p):
 # Title
 # ===========================================================================
 para("Supplementary Material", bold=True, size=14, after=8)
-para("Age-stratified hospital care, comorbidity, and discharge outcomes in adults "
-     "with malignant glioma in Germany: a nationwide analysis of administrative data",
+para("Age and inpatient care in malignant glioma: treatment intensity and discharge "
+     "outcomes in a nationwide hospital population",
      italic=True, size=11, after=10)
 para("Contents: S1 Codebook and definitions; S2 Methods appendix; "
      "S3 Supplementary tables (S1-S6); S4 Reporting checklist (RECORD); "

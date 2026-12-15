@@ -11,7 +11,7 @@ from docx.oxml import OxmlElement
 BLACK = RGBColor(0, 0, 0)
 FONT = "Times New Roman"
 HDR_SHADE = "D9E2F3"
-RUNNING_TITLE = "Age and hospital care in malignant glioma"
+RUNNING_TITLE = "Age and inpatient care in malignant glioma"
 
 rows = {r["age_band"]: r for r in csv.DictReader(
     open("derived_data/principal_cohort_by_age.csv"))}

@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this analysis code, please cite the associated article."
-title: "Age-stratified hospital care, comorbidity, and discharge outcomes in adults with malignant glioma in Germany: a nationwide analysis of administrative data"
+title: "Age and inpatient care in malignant glioma: treatment intensity and discharge outcomes in a nationwide hospital population"
 authors:
   - family-names: "Lawson McLean"
     given-names: "Aaron"
@@ -17,6 +17,9 @@ authors:
   - family-names: "Krex"
     given-names: "Dietmar"
     affiliation: "Department of Neurosurgery, University Hospital Carl Gustav Carus, Dresden University of Technology, Dresden, Germany"
+  - family-names: "Lück"
+    given-names: "Sven"
+    affiliation: "Brandenburg Medical School Theodor Fontane and Faculty of Health Sciences Brandenburg, Rüdersdorf bei Berlin, Germany; Protestant University of Applied Sciences Berlin, Berlin, Germany"
   - family-names: "Senft"
     given-names: "Christian"
     affiliation: "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena, Jena, Germany"
@@ -26,6 +29,6 @@ authors:
 year: 2026
 license: MIT
 repository-code: "https://github.com/rnmcln/inek-c71-age-2026"
-version: "1.1.0"
+version: "1.2.0"
 date-released: "2026-12-15"
 doi: "10.5281/zenodo.25219323"

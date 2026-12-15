@@ -1,6 +1,6 @@
 # Study summary
 
-**Age-stratified hospital care, comorbidity, and discharge outcomes in adults with malignant glioma in Germany: a nationwide analysis of administrative data.**
+**Age and inpatient care in malignant glioma: treatment intensity and discharge outcomes in a nationwide hospital population.**
 
 This document is a detailed overview of the study for readers of the analysis code. It states
 what the analysis establishes, what it does not, and the key quantitative results. Full
